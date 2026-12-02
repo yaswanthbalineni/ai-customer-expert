@@ -1,0 +1,13 @@
+@"
+.env
+**/.env
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+"@ | Set-Content .gitignore
+@"
+DATABASE_URL=postgresql+psycopg://postgres:your_password@localhost:5432/ai_customer_expert
+JWT_SECRET_KEY=your_secret_key_here
+ACCESS_TOKEN_EXPIRE_MINUTES=30
+"@ | Set-Content backend/.env.example
